@@ -140,10 +140,10 @@ Follow the example in the preflight reference.
 
 ## Run the checker
 
-Use [scripts/check_poster_contrast.py](./scripts/check_poster_contrast.py) from this directory.
+Use [scripts/check_poster_contrast.py](./scripts/check_poster_contrast.py) from this directory against the bundled offline fixtures ([fixtures/proof.svg](./fixtures/proof.svg), [fixtures/proof.html](./fixtures/proof.html), [fixtures/failing-proof.html](./fixtures/failing-proof.html)) and compare with [fixtures/expected.json](./fixtures/expected.json).
 ```sh
-python3 scripts/check_poster_contrast.py proof.svg
-python3 scripts/check_poster_contrast.py proof.html --margin 0.05 --ratio 1.3
+python3 scripts/check_poster_contrast.py fixtures/proof.svg
+python3 scripts/check_poster_contrast.py fixtures/proof.html --margin 0.05 --ratio 1.3
 ```
 Compare record count with the layer inventory.
 Correct invalid measurements before judging design failures.

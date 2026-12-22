@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" data-poster="600 800">
+  <rect width="600" height="800" fill="#fff"/>
+  <text x="48" y="120" font-size="64" data-box="44 52 300 80"
+    data-size="64" data-fg="#111" data-bg="#fff" fill="#111">Tides</text>
+  <text x="48" y="720" font-size="20" data-box="44 694 240 32"
+    data-size="20" data-fg="#333" data-bg="#fff" fill="#333">Field notes</text>
+</svg>

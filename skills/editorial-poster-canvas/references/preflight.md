@@ -52,6 +52,7 @@ Compare the printed count with every text layer, including labels converted to p
 Each distinct size is a tier. Require two or more tiers.
 The bottom minimum is 1.2 times the base margin. Check adjacent size ratios in ascending order.
 Exit 0 passes declared checks, 1 signals a design failure and 2 signals invalid input.
+Both examples above are bundled as offline fixtures in [../fixtures/proof.svg](../fixtures/proof.svg) and [../fixtures/proof.html](../fixtures/proof.html), alongside a negative case in [../fixtures/failing-proof.html](../fixtures/failing-proof.html) and verified outputs in [../fixtures/expected.json](../fixtures/expected.json).
 
 ## Contrast calculation
 
