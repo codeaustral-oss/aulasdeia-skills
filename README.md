@@ -1,7 +1,7 @@
 # Aulas de IA Skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Agent%20Skills-20%20Production%20Playbooks-14532d)](https://aulasdeia.com/skills)
+[![Skills](https://img.shields.io/badge/Agent%20Skills-20%20Production%20Playbooks-2249C4)](https://aulasdeia.com/skills)
 [![Compatible](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20OpenCode-111827)](https://aulasdeia.com/es/skills)
 
 **Open-source multi-agent AI skills library by [Aulas de IA](https://aulasdeia.com/skills) ([Español](https://aulasdeia.com/es/skills)) — built for Antigravity, Claude Code, Codex, Cursor, and OpenCode.**
@@ -97,6 +97,12 @@ python3 scripts/validate.py
 - **Open Machine-Readable AI Pricing & Catalog Datasets (`data.md`):**
   - Português: [aulasdeia.com/data.md](https://aulasdeia.com/data.md)
   - Español: [aulasdeia.com/es/data.md](https://aulasdeia.com/es/data.md)
+- **Reproducible AI Benchmarks (RAG pgvector & Speech-to-Text WER):**
+  - RAG pgvector: [PT](https://aulasdeia.com/benchmark-rag-pgvector) · [ES](https://aulasdeia.com/es/benchmark-rag-pgvector)
+  - Speech Recognition / STT: [PT](https://aulasdeia.com/benchmark-reconhecimento-voz) · [ES](https://aulasdeia.com/es/benchmark-reconocimiento-voz)
+- **Aulas de IA Mobile App (iPhone, iPad & Android — free Lesson 1 + offline 50+ Skills):**
+  - Web overview: [aulasdeia.com/app](https://aulasdeia.com/app) · [aulasdeia.com/es/app](https://aulasdeia.com/es/app)
+  - Stores: [App Store](https://apps.apple.com/app/id6820250725) · [Google Play](https://play.google.com/store/apps/details?id=com.aiclases.app)
 - **Courses on AI Agents, MCP, Claude Code, Codex & Video with Code:** [aulasdeia.com/cursos](https://aulasdeia.com/cursos) · [aulasdeia.com/es/cursos](https://aulasdeia.com/es/cursos)
 
 ---
